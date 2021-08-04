@@ -19,5 +19,5 @@ const data = [{
 chartOption.setData(data);
 ```
 
-## setAxisOption: Array<`AxisOption`>
+## setAxisOption: Array<[AxisOption](https://github.com/odj0220/vue-dj-chart/wiki/AxisOption)>
 vue-dj-chart 내부에서 DjChartObject를 이용하여 AxisOption을 생성할때 사용하는 함수
