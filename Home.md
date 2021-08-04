@@ -21,9 +21,11 @@ chartOption.setData(data);
 
 ## setAxisOption(): Array<[AxisOption](https://github.com/odj0220/vue-dj-chart/wiki/AxisOption)>
 vue-dj-chart 내부에서 DjChartObject를 이용하여 AxisOption을 생성할때 사용하는 함수
-
+DjChartOption에 "data" 와 "yAxisOptions" 가 설정 되어 있을 경우만 정상 동작 가능
 ## getKeys(): Array<string>
+현재 차트의 key 목록을 반환, "data" 가 set 되어 있을 경우만 정상 동작
 ## getLegends(): {[key: string]: string}
+차트에 반영된 데이터를 이용하여 legend를 생성 할 수 있는 정보를 리턴
 ## filterAll(): void
 필터 초기화
 
