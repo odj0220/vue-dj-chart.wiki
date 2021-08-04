@@ -30,4 +30,7 @@ DjChartOption에 "data" 와 "yAxisOptions" 가 설정 되어 있을 경우만 �
 필터 초기화
 
 # Example
-## [pieChart]()
+## [composite](https://github.com/odj0220/vue-dj-chart/wiki/composite)
+## [pieChart](https://github.com/odj0220/vue-dj-chart/wiki/pieChart)
+## [cloudChart](https://github.com/odj0220/vue-dj-chart/wiki/cloudChart)
+## [dcChart](https://github.com/odj0220/vue-dj-chart/wiki/dcChart)
