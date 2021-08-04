@@ -1,0 +1,14 @@
+axisLabel;
+  color;
+  domain;
+  hide;
+  series;
+  errorBar;
+  type;
+  size;
+  tickFormat;
+  ticks;
+  renderArea;
+  smooth;
+  dashStyle;
+  lineWidth;
