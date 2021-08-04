@@ -2,7 +2,11 @@ Welcome to the vue-dj-chart wiki!
 
 # DjChartOption
 djChart를 render 하기위해 `new DjChartOption(DjChartObject)`로 객체 생성 후 `vue-dj-chart`에 `:option` 으로 추가
-## setData
+````
+const chartOption = new DjChartOption({...});
+````
+
+## setData(Array<{key:any, value:any}>): void
 chart render 이후 데이터를 변경하기위해 사용
 ```
 const data = [{
@@ -11,4 +15,9 @@ const data = [{
    key: 'c', value: 15
    key: 'd', value: 45
 }]
+
+chartOption.setData(data);
 ```
+
+## setAxisOption: Array<AxisOption>
+vue-dj-chart 내부에서 DjChartObject를 이용하여 AxisOption을 생성할때 사용하는 함수
